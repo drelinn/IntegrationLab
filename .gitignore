@@ -1,0 +1,8 @@
+out/
+build/
+.vs/
+.vscode/
+CMakeUserPresets.json
+CppProperties.json
+*.user
+vcpkg_installed/
